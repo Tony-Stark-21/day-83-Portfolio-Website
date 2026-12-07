@@ -13,11 +13,11 @@ from wtforms import StringField, PasswordField, SubmitField, TextAreaField, URLF
 from wtforms.validators import DataRequired, URL
 from werkzeug.security import check_password_hash, generate_password_hash
 import os
-SECRET_KEY = os.environ.get('SECRET_KEY')
+
 app = Flask(__name__)
-app.config['SECRET_KEY'] = os.environ.get('SECRET_KEY')
+app.config['SECRET_KEY'] = os.environ.get('SECRET_KEY','dev-fallback-secret-key')
 bootstrap = Bootstrap5(app)
-app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///database.db'
+app.config['SQLALCHEMY_DATABASE_URI'] = os.environ.get('DB_URI', 'sqlite:///database.db')
 login_manager = LoginManager()
 login_manager.init_app(app)
 EMAIL_USERNAME = os.environ.get('EMAIL_USERNAME')
