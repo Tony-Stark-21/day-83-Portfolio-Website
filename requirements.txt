@@ -7,4 +7,4 @@ Flask-WTF
 WTForms
 Werkzeug
 gunicorn
-psycopg2-binary
+psycopg[binary]
