@@ -1,0 +1,19 @@
+# Virtual environment & Python cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local SQLite database & Flask instance folder
+instance/
+*.db
+*.sqlite3
+
+# Environment variables & secrets
+.env
+
+# IDE & OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

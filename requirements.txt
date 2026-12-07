@@ -1,0 +1,10 @@
+Flask
+Bootstrap-Flask
+Flask-Login
+Flask-SQLAlchemy
+SQLAlchemy
+Flask-WTF
+WTForms
+Werkzeug
+gunicorn
+psycopg2-binary
