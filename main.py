@@ -38,7 +38,7 @@ db = SQLAlchemy(model_class=Base)
 db.init_app(app)
 
 class User(UserMixin, db.Model):
-    __tablename__ = 'users'
+    __tablename__ = 'portfolio_admin'
     id : Mapped[int] = db.Column(db.Integer, primary_key=True)
     username : Mapped[str] = mapped_column(db.String(64), unique=True, nullable=False)
     password : Mapped[str] = mapped_column(db.String(250), nullable=False)
